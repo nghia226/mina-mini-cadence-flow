@@ -1,0 +1,22 @@
+# Temporary & Cadence runtime files
+tmp/
+*.log
+*.log*
+*.cmd
+*.cmd*
+*.rguide
+*.ctstch
+*.enc
+*.enc.dat/
+fv/
+scheduling_file.*
+*.asrt
+*.asrt.*
+streamOut.map
+.cadence/
+*.swp
+*.bak
+
+# Large extracted ETM Liberty models (>50 MB GitHub warning; regenerate via do_extract_model)
+macros/LDM_Group_v3_slow.lib
+macros/LDM_Group_v3_fast.lib

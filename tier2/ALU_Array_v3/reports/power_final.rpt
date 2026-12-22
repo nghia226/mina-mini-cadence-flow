@@ -1,0 +1,93 @@
+*----------------------------------------------------------------------------------------
+*	Encounter 13.10-p003_1 (32bit) 04/17/2013 15:43 (Linux 2.6)
+*	
+*
+* 	Date & Time:	2026-Dec-22 13:38:06 (2026-Dec-22 07:38:06 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: ALU_Array_v3
+*
+*	Liberty Libraries used: 
+*	        /home/buet/cadence/EDI/share/FoundationFlows/EXAMPLES/PROTO/LIBS/GPDK/LIBS/GPDK045/timing/slow.lib
+*	        /mnt/hgfs/exchange/mina_mini_cadence/macros/ALU_slow.lib
+*
+*	Power Domain used: 
+*		Rail:        VDD 	Voltage:       1.08 
+*
+*       Power View : slow_view
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: N.A.
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs 
+*
+*       report_power -outfile ./reports/power_final.rpt
+*
+-----------------------------------------------------------------------------------------
+
+
+Total Power 
+-----------------------------------------------------------------------------------------
+Total Internal Power:        0.04667278 	   23.6928%
+Total Switching Power:       0.15029522 	   76.2952%
+Total Leakage Power:         0.00002359 	    0.0120%
+Total Power:                 0.19699159 
+-----------------------------------------------------------------------------------------
+
+
+Group                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Sequential                       0.01682     0.00412    9.79e-06     0.02095       10.64 
+Macro                                  0      0.1054           0      0.1054       53.51 
+IO                                     0           0           0           0           0 
+Combinational                  0.0001216   0.0003184   8.585e-07   0.0004409      0.2238 
+Clock (Combinational)            0.02973     0.04045   1.294e-05     0.07019       35.63 
+Clock (Sequential)                     0           0           0           0           0 
+-----------------------------------------------------------------------------------------
+Total                            0.04667      0.1503   2.359e-05       0.197         100 
+-----------------------------------------------------------------------------------------
+
+
+Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+VDD                      1.08    0.04667      0.1503   2.359e-05       0.197         100 
+
+
+Clock                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+core_clock                       0.02973     0.04045   1.294e-05     0.07019       35.63 
+-----------------------------------------------------------------------------------------
+Total (excluding duplicates)     0.02973     0.04045   1.294e-05     0.07019       35.63 
+-----------------------------------------------------------------------------------------
+
+
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+* 		Highest Average Power:       gen_alu_lane[5].alu (ALU): 	  0.009646 
+* 		Highest Leakage Power:                CLK__L1_I0 (CLKBUFX20): 	 8.403e-07 
+* 		Total Cap: 	1.71376e-11 F
+* 		Total instances in design:    74
+* 		Total instances in design with no power:     0
+*          Total instances in design with no activity:     0
+* 		Total Fillers and Decap:     0
+-----------------------------------------------------------------------------------------
+

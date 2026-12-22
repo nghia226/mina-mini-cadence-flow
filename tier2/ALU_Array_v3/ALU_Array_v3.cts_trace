@@ -1,0 +1,105 @@
+
+
+
+
+
+Tracing Clock CLK
+
+****** Clock Tree (CLK) Structure
+Nr. Subtrees                   : 1
+Nr. Sinks                      : 50
+Nr.          Rising  Sync Pins : 50
+Nr. Inverter Rising  Sync Pins : 0
+Nr.          Falling Sync Pins : 0
+Nr. Inverter Falling Sync Pins : 0
+Nr. Unsync Pins                : 0
+
+** Leaf Pins
+CELL (PORT)                            Nr.
+-----------------------------------------------
+DFFRHQX2 (CK)                           30
+ALU (CLK)                               20
+-----------------------------------------------
+
+
+
+
+** Unsync Pins
+CELL (PORT)                            Nr.
+-----------------------------------------------
+-----------------------------------------------
+
+
+
+
+** Gate Component Input Pins
+CELL (PORT)                            Nr.
+-----------------------------------------------
+-----------------------------------------------
+
+
+
+** Subtree Detail
+*DEPTH 0 Input_Pin: (EMPTY) Output_Pin: (CLK) Cell: (EMPTY) Net: (CLK) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Unsync Pins            : 0
+          Nr. of Total Sync Pins        : 50
+          Nr. of     Rising  Sync Pins  : 50
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+***********************************************************
+
+****** Pre CTS Detail Structure for clock CLK
+*DEPTH 0: CLK
+ (Sync)gen_alu_lane[0].alu/CLK
+ (Sync)gen_alu_lane[10].alu/CLK
+ (Sync)gen_alu_lane[11].alu/CLK
+ (Sync)gen_alu_lane[12].alu/CLK
+ (Sync)gen_alu_lane[13].alu/CLK
+ (Sync)gen_alu_lane[14].alu/CLK
+ (Sync)gen_alu_lane[15].alu/CLK
+ (Sync)gen_alu_lane[16].alu/CLK
+ (Sync)gen_alu_lane[17].alu/CLK
+ (Sync)gen_alu_lane[18].alu/CLK
+ (Sync)gen_alu_lane[19].alu/CLK
+ (Sync)gen_alu_lane[1].alu/CLK
+ (Sync)gen_alu_lane[2].alu/CLK
+ (Sync)gen_alu_lane[3].alu/CLK
+ (Sync)gen_alu_lane[4].alu/CLK
+ (Sync)gen_alu_lane[5].alu/CLK
+ (Sync)gen_alu_lane[6].alu/CLK
+ (Sync)gen_alu_lane[7].alu/CLK
+ (Sync)gen_alu_lane[8].alu/CLK
+ (Sync)gen_alu_lane[9].alu/CLK
+ (Sync)meta_block_last_stage_2_reg/CK
+ (Sync)meta_context_last_stage_2_reg/CK
+ (Sync)meta_dest_group_stage_2_reg[1]/CK
+ (Sync)meta_dest_group_stage_2_reg[0]/CK
+ (Sync)meta_write_addr_stage_2_reg[5]/CK
+ (Sync)meta_write_addr_stage_2_reg[4]/CK
+ (Sync)meta_write_addr_stage_2_reg[3]/CK
+ (Sync)meta_write_addr_stage_2_reg[2]/CK
+ (Sync)meta_write_addr_stage_2_reg[1]/CK
+ (Sync)meta_write_addr_stage_2_reg[0]/CK
+ (Sync)meta_valid_stage_2_reg/CK
+ (Sync)meta_fused_pool_stage_2_reg/CK
+ (Sync)meta_pool_phase_stage_2_reg[1]/CK
+ (Sync)meta_pool_phase_stage_2_reg[0]/CK
+ (Sync)meta_pool_tail_valid_stage_2_reg/CK
+ (Sync)meta_block_last_stage_1_reg/CK
+ (Sync)meta_context_last_stage_1_reg/CK
+ (Sync)meta_dest_group_stage_1_reg[0]/CK
+ (Sync)meta_dest_group_stage_1_reg[1]/CK
+ (Sync)meta_fused_pool_stage_1_reg/CK
+ (Sync)meta_write_addr_stage_1_reg[2]/CK
+ (Sync)meta_pool_phase_stage_1_reg[1]/CK
+ (Sync)meta_pool_tail_valid_stage_1_reg/CK
+ (Sync)meta_valid_stage_1_reg/CK
+ (Sync)meta_write_addr_stage_1_reg[4]/CK
+ (Sync)meta_write_addr_stage_1_reg[1]/CK
+ (Sync)meta_write_addr_stage_1_reg[3]/CK
+ (Sync)meta_pool_phase_stage_1_reg[0]/CK
+ (Sync)meta_write_addr_stage_1_reg[5]/CK
+ (Sync)meta_write_addr_stage_1_reg[0]/CK

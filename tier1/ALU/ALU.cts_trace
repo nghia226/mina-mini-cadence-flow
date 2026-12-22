@@ -1,0 +1,185 @@
+
+
+
+
+
+Tracing Clock CLK
+
+****** Clock Tree (CLK) Structure
+Nr. Subtrees                   : 1
+Nr. Sinks                      : 128
+Nr.          Rising  Sync Pins : 128
+Nr. Inverter Rising  Sync Pins : 0
+Nr.          Falling Sync Pins : 0
+Nr. Inverter Falling Sync Pins : 0
+Nr. Unsync Pins                : 0
+
+** Leaf Pins
+CELL (PORT)                            Nr.
+-----------------------------------------------
+SDFFRXL (CK)                            6
+DFFRX2 (CK)                             6
+DFFRHQX2 (CK)                           106
+SDFFRHQX1 (CK)                          10
+-----------------------------------------------
+
+
+
+
+** Unsync Pins
+CELL (PORT)                            Nr.
+-----------------------------------------------
+-----------------------------------------------
+
+
+
+
+** Gate Component Input Pins
+CELL (PORT)                            Nr.
+-----------------------------------------------
+-----------------------------------------------
+
+
+
+** Subtree Detail
+*DEPTH 0 Input_Pin: (EMPTY) Output_Pin: (CLK) Cell: (EMPTY) Net: (CLK) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Unsync Pins            : 0
+          Nr. of Total Sync Pins        : 128
+          Nr. of     Rising  Sync Pins  : 128
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+***********************************************************
+
+****** Pre CTS Detail Structure for clock CLK
+*DEPTH 0: CLK
+ (Sync)mac/bias_rg_reg[0]/CK
+ (Sync)mac/bias_rg_reg[10]/CK
+ (Sync)mac/bias_rg_reg[11]/CK
+ (Sync)mac/bias_rg_reg[12]/CK
+ (Sync)mac/bias_rg_reg[13]/CK
+ (Sync)mac/bias_rg_reg[14]/CK
+ (Sync)mac/bias_rg_reg[15]/CK
+ (Sync)mac/bias_rg_reg[1]/CK
+ (Sync)mac/bias_rg_reg[2]/CK
+ (Sync)mac/bias_rg_reg[3]/CK
+ (Sync)mac/bias_rg_reg[4]/CK
+ (Sync)mac/bias_rg_reg[5]/CK
+ (Sync)mac/bias_rg_reg[6]/CK
+ (Sync)mac/bias_rg_reg[7]/CK
+ (Sync)mac/bias_rg_reg[8]/CK
+ (Sync)mac/bias_rg_reg[9]/CK
+ (Sync)mac/rounded_product_rg_reg[0]/CK
+ (Sync)mac/rounded_product_rg_reg[10]/CK
+ (Sync)mac/rounded_product_rg_reg[11]/CK
+ (Sync)mac/rounded_product_rg_reg[12]/CK
+ (Sync)mac/rounded_product_rg_reg[13]/CK
+ (Sync)mac/rounded_product_rg_reg[14]/CK
+ (Sync)mac/rounded_product_rg_reg[15]/CK
+ (Sync)mac/rounded_product_rg_reg[1]/CK
+ (Sync)mac/rounded_product_rg_reg[2]/CK
+ (Sync)mac/rounded_product_rg_reg[3]/CK
+ (Sync)mac/rounded_product_rg_reg[4]/CK
+ (Sync)mac/rounded_product_rg_reg[5]/CK
+ (Sync)mac/rounded_product_rg_reg[6]/CK
+ (Sync)mac/rounded_product_rg_reg[7]/CK
+ (Sync)mac/rounded_product_rg_reg[8]/CK
+ (Sync)mac/rounded_product_rg_reg[9]/CK
+ (Sync)mac/accumulation_rg_reg[10]/CK
+ (Sync)mac/accumulation_rg_reg[4]/CK
+ (Sync)mac/accumulation_rg_reg[5]/CK
+ (Sync)mac/accumulation_rg_reg[6]/CK
+ (Sync)mac/accumulation_rg_reg[7]/CK
+ (Sync)mac/accumulation_rg_reg[8]/CK
+ (Sync)mac/accumulation_rg_reg[9]/CK
+ (Sync)mac/accumulation_rg_reg[0]/CK
+ (Sync)mac/accumulation_rg_reg[12]/CK
+ (Sync)mac/accumulation_rg_reg[13]/CK
+ (Sync)mac/accumulation_rg_reg[14]/CK
+ (Sync)mac/accumulation_rg_reg[11]/CK
+ (Sync)mac/accumulation_rg_reg[1]/CK
+ (Sync)mac/accumulation_rg_reg[2]/CK
+ (Sync)mac/accumulation_rg_reg[3]/CK
+ (Sync)mac/S0_valid_rg_reg/CK
+ (Sync)mac/S1_valid_rg_reg/CK
+ (Sync)mac/D0_out_reg[0]/CK
+ (Sync)mac/D0_out_reg[3]/CK
+ (Sync)mac/D0_out_reg[4]/CK
+ (Sync)mac/D0_out_reg[5]/CK
+ (Sync)mac/D0_out_reg[6]/CK
+ (Sync)mac/D0_out_reg[7]/CK
+ (Sync)mac/D0_out_reg[8]/CK
+ (Sync)mac/D0_out_reg[9]/CK
+ (Sync)mac/D0_out_reg[10]/CK
+ (Sync)mac/D0_out_reg[11]/CK
+ (Sync)mac/D0_out_reg[12]/CK
+ (Sync)mac/D0_out_reg[13]/CK
+ (Sync)mac/D0_out_reg[14]/CK
+ (Sync)mac/D0_out_reg[1]/CK
+ (Sync)mac/D0_out_reg[2]/CK
+ (Sync)mac/D0_out_reg[15]/CK
+ (Sync)mac/S2_valid_rg_reg/CK
+ (Sync)mac/D0_valid_reg/CK
+ (Sync)mac/ReLU_en_rg_reg/CK
+ (Sync)mac/both_negative_rg_reg/CK
+ (Sync)mac/accumulation_rg_reg[15]/CK
+ (Sync)max/Max_out_reg[0]/CK
+ (Sync)max/Max_out_reg[10]/CK
+ (Sync)max/Max_out_reg[11]/CK
+ (Sync)max/Max_out_reg[12]/CK
+ (Sync)max/Max_out_reg[13]/CK
+ (Sync)max/Max_out_reg[14]/CK
+ (Sync)max/Max_out_reg[15]/CK
+ (Sync)max/Max_out_reg[1]/CK
+ (Sync)max/Max_out_reg[2]/CK
+ (Sync)max/Max_out_reg[3]/CK
+ (Sync)max/Max_out_reg[4]/CK
+ (Sync)max/Max_out_reg[5]/CK
+ (Sync)max/Max_out_reg[6]/CK
+ (Sync)max/Max_out_reg[7]/CK
+ (Sync)max/Max_out_reg[8]/CK
+ (Sync)max/Max_out_reg[9]/CK
+ (Sync)max/Max_valid_out_reg/CK
+ (Sync)max/S0_valid_rg_reg/CK
+ (Sync)max/S1_valid_rg_reg/CK
+ (Sync)max/S2_rg_reg[0]/CK
+ (Sync)max/S2_rg_reg[10]/CK
+ (Sync)max/S2_rg_reg[12]/CK
+ (Sync)max/S2_rg_reg[13]/CK
+ (Sync)max/S2_rg_reg[15]/CK
+ (Sync)max/S2_rg_reg[1]/CK
+ (Sync)max/S2_rg_reg[2]/CK
+ (Sync)max/S2_rg_reg[4]/CK
+ (Sync)max/S2_rg_reg[5]/CK
+ (Sync)max/S2_rg_reg[7]/CK
+ (Sync)max/S2_rg_reg[8]/CK
+ (Sync)max/S2_rg_reg[9]/CK
+ (Sync)max/S2_valid_rg_reg/CK
+ (Sync)max/max_S0_S1_rg_reg[0]/CK
+ (Sync)max/max_S0_S1_rg_reg[11]/CK
+ (Sync)max/max_S0_S1_rg_reg[14]/CK
+ (Sync)max/max_S0_S1_rg_reg[1]/CK
+ (Sync)max/max_S0_S1_rg_reg[3]/CK
+ (Sync)max/max_S0_S1_rg_reg[4]/CK
+ (Sync)max/max_S0_S1_rg_reg[5]/CK
+ (Sync)max/max_S0_S1_rg_reg[6]/CK
+ (Sync)max/max_S0_S1_rg_reg[7]/CK
+ (Sync)max/max_S0_S1_rg_reg[8]/CK
+ (Sync)max/max_S0_S1_rg_reg[2]/CK
+ (Sync)max/max_S0_S1_rg_reg[15]/CK
+ (Sync)max/max_S0_S1_rg_reg[13]/CK
+ (Sync)max/max_S0_S1_rg_reg[12]/CK
+ (Sync)max/max_S0_S1_rg_reg[10]/CK
+ (Sync)max/max_S0_S1_rg_reg[9]/CK
+ (Sync)max/S2_rg_reg[6]/CK
+ (Sync)max/S2_rg_reg[3]/CK
+ (Sync)max/S2_rg_reg[14]/CK
+ (Sync)max/S2_rg_reg[11]/CK
+ (Sync)CFG_2_rg_reg[1]/CK
+ (Sync)En_2_rg_reg/CK
+ (Sync)CFG_2_rg_reg[0]/CK
+ (Sync)CFG_1_rg_reg[0]/CK
+ (Sync)CFG_1_rg_reg[1]/CK
+ (Sync)En_1_rg_reg/CK
