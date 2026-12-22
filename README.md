@@ -24,6 +24,24 @@
 | `LDM_Group_v3` (Tier 2) | `950.00 × 770.01 µm` (20× `LUTRAM64`) | `+7.345 ns` | `+1.800 ns` | `0 / 1,220` | `0` signal (5 M1 rail minhole) |
 | `myip_v1_0` (Tier 3 Syn) | `2.24 mm²` (12,788 std cells + 5 macros) | `+2.046 ns` (pre-PnR) | — | `0` | — |
 
+## Layout Gallery (Cadence Encounter EDI v13.10)
+
+### Tier 1 — Leaf Macros (`Metal1–Metal4`)
+
+| `ALU` (`86.97 × 83.90 µm`) | `LUTRAM64_2R1W` (`150.34 × 148.88 µm`, 2,668 cells) |
+| :---: | :---: |
+| ![Tier 1 ALU Layout](images/tier1_ALU_layout.png) | ![Tier 1 LUTRAM64_2R1W Layout](images/tier1_LUTRAM64_layout.png) |
+
+### Tier 2 — Sub-System Macros (`Metal1–Metal6`, 5×4 Macro Grids)
+
+| `ALU_Array_v3` Floorplan (20 × `ALU`) | `ALU_Array_v3` Routed Layout (`610 × 530 µm`) |
+| :---: | :---: |
+| ![Tier 2 ALU_Array_v3 Floorplan](images/tier2_ALU_Array_floorplan.png) | ![Tier 2 ALU_Array_v3 Layout](images/tier2_ALU_Array_layout.png) |
+
+| `LDM_Group_v3` Floorplan (20 × `LUTRAM64_2R1W`) | `LDM_Group_v3` Routed Layout (`950 × 770 µm`) |
+| :---: | :---: |
+| ![Tier 2 LDM_Group_v3 Floorplan](images/tier2_LDM_Group_floorplan.png) | ![Tier 2 LDM_Group_v3 Layout](images/tier2_LDM_Group_layout.png) |
+
 ## Repository Structure
 
 ```text
