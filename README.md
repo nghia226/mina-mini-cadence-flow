@@ -48,9 +48,17 @@
 | :---: | :---: |
 | ![Tier 3 Top Floorplan](images/tier3_top_floorplan.png) | ![Tier 3 Top Layout](images/tier3_top_layout.png) |
 
-| Central Standard-Cell Region Zoom |
+| Central Standard-Cell Region Zoom | Placement View (Macros + Standard Cells) |
+| :---: | :---: |
+| ![Tier 3 Top Center Zoom](images/tier3_top_zoom_center.png) | ![Tier 3 Top Placement](images/tier3_top_placement.png) |
+
+| Signal Routing (M1–M8 Signal Buses Only) | Clock Tree Synthesis (`s00_axi_aclk` CTS) |
+| :---: | :---: |
+| ![Tier 3 Top Routing](images/tier3_top_routing.png) | ![Tier 3 Top Clock Tree](images/tier3_top_clock_tree.png) |
+
+| Congestion Overlay (0% Overcon) |
 | :---: |
-| ![Tier 3 Top Center Zoom](images/tier3_top_zoom_center.png) |
+| ![Tier 3 Top Congestion](images/tier3_top_congestion.png) |
 
 ## Repository Structure
 
