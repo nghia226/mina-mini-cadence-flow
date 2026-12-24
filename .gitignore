@@ -20,3 +20,6 @@ streamOut.map
 # Large extracted ETM Liberty models (>50 MB GitHub warning; regenerate via do_extract_model)
 macros/LDM_Group_v3_slow.lib
 macros/LDM_Group_v3_fast.lib
+
+# Uncompressed top-level GDSII (>50 MB; compressed .gds.gz is tracked instead)
+tier3/top/output/myip_v1_0_final.gds

@@ -1,0 +1,96 @@
+*----------------------------------------------------------------------------------------
+*	Encounter 13.10-p003_1 (32bit) 04/17/2013 15:43 (Linux 2.6)
+*	
+*
+* 	Date & Time:	2026-Dec-24 06:31:45 (2026-Dec-24 00:31:45 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: myip_v1_0
+*
+*	Liberty Libraries used: 
+*	        /home/buet/cadence/EDI/share/FoundationFlows/EXAMPLES/PROTO/LIBS/GPDK/LIBS/GPDK045/timing/slow.lib
+*	        /mnt/hgfs/exchange/mina_mini_cadence/macros/MEM1_4096X32_slow.lib
+*	        /mnt/hgfs/exchange/mina_mini_cadence/macros/MEM2_128X16_slow.lib
+*	        /mnt/hgfs/exchange/mina_mini_cadence/macros/ALU_Array_v3_slow.lib
+*	        /mnt/hgfs/exchange/mina_mini_cadence/macros/LDM_Group_v3_slow.lib
+*
+*	Power Domain used: 
+*		Rail:        VDD 	Voltage:       1.08 
+*
+*       Power View : slow_view
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: N.A.
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs 
+*
+*       report_power -outfile ./reports/power_final.rpt
+*
+-----------------------------------------------------------------------------------------
+
+
+Total Power 
+-----------------------------------------------------------------------------------------
+Total Internal Power:       16.63600100 	    7.5811%
+Total Switching Power:       2.80159442 	    1.2767%
+Total Leakage Power:       200.00270238 	   91.1422%
+Total Power:               219.44030170 
+-----------------------------------------------------------------------------------------
+
+
+Group                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Sequential                         1.131     0.09534    0.000683       1.227       0.559 
+Macro                              14.99      0.3293         200       215.3       98.12 
+IO                                     0           0           0           0           0 
+Combinational                     0.3899       2.104    0.001961       2.496       1.137 
+Clock (Combinational)             0.1275      0.2731    5.58e-05      0.4007      0.1826 
+Clock (Sequential)                     0           0           0           0           0 
+-----------------------------------------------------------------------------------------
+Total                              16.64       2.802         200       219.4         100 
+-----------------------------------------------------------------------------------------
+
+
+Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+VDD                      1.08      16.64       2.802         200       219.4         100 
+
+
+Clock                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+s00_axi_aclk                      0.1275      0.2731    5.58e-05      0.4007      0.1826 
+-----------------------------------------------------------------------------------------
+Total (excluding duplicates)      0.1275      0.2731    5.58e-05      0.4007      0.1826 
+-----------------------------------------------------------------------------------------
+
+
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+* 		Highest Average Power: cnn_core/datapath/bias_ram/u_bias_sram (MEM2_128X16): 	       110 
+* 		Highest Leakage Power: cnn_core/datapath/weight_ram/u_weight_sram (MEM1_4096X32): 	       100 
+* 		Total Cap: 	5.51668e-10 F
+* 		Total instances in design: 14456
+* 		Total instances in design with no power:     0
+*          Total instances in design with no activity:     0
+* 		Total Fillers and Decap:     0
+-----------------------------------------------------------------------------------------
+
