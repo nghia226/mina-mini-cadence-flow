@@ -14,15 +14,33 @@
 | **Tier 3** | `myip_v1_0` (Synthesis) | Top AXI4-Lite + CNN Core + 5 Hard Macros (2× `LDM_Group_v3`, 1× `ALU_Array_v3`, 1× `MEM1_4096X32`, 1× `MEM2_128X16`) | — | ✅ Done |
 | **Tier 3** | `myip_v1_0` (PnR & GDSII) | Perimeter macro floorplan (`2250 × 2150 µm` die), CTS, M1–M8 routing, post-route opt, final merged GDSII | M7–M8 / M1–M8 / M6 | ✅ Done |
 
-## Verified Signoff Metrics (Current Progress)
+## Verified Signoff Metrics (All Tiers — Final Post-Route)
 
-| Block | Size / Area | Setup WNS (Slow 125 °C) | Hold WNS (Fast 0 °C) | Violating Paths | DRC |
-| :--- | :--- | :---: | :---: | :---: | :---: |
-| `ALU` (Tier 1) | `86.97 × 83.90 µm` | `+11.180 ns` | `+0.062 ns` | `0` | `0` |
-| `LUTRAM64_2R1W` (Tier 1) | `150.34 × 148.88 µm` (2,668 cells) | `+11.572 ns` | `+0.093 ns` | `0 / 3,104` | `0` |
-| `ALU_Array_v3` (Tier 2) | `610.00 × 530.01 µm` (20× `ALU`) | `+11.263 ns` | `+0.064 ns` | `0 / 1,465` | `0` |
-| `LDM_Group_v3` (Tier 2) | `950.00 × 770.01 µm` (20× `LUTRAM64`) | `+7.345 ns` | `+1.800 ns` | `0 / 1,220` | `0` signal (5 M1 rail minhole) |
-| `myip_v1_0` (Tier 3 Top — **Final**) | `2250 × 2150 µm` (`4.84 mm²` die, 12,788+ std cells + 5 macros) | **`+0.174 ns`** | **`+0.018 ns`** | **`0 / 7,748`** | `0` signal (4 M1 SRAM edge) |
+### 1. Timing, CTS Clock Skew & Physical Verification
+
+| Block | Frequency | Setup WNS (Slow 125 °C) | Hold WNS (Fast 0 °C) | Violating Paths | CTS Skew | Signal DRC |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| `ALU` (Tier 1) | 50 MHz | `+11.180 ns` | `+0.062 ns` | `0` | `9.1 ps` | `0` |
+| `LUTRAM64_2R1W` (Tier 1) | 50 MHz | `+11.572 ns` | `+0.093 ns` | `0 / 3,104` | `10.5 ps` | `0` |
+| `ALU_Array_v3` (Tier 2) | 50 MHz | `+11.263 ns` | `+0.064 ns` | `0 / 1,465` | `14.0 ps` | `0` |
+| `LDM_Group_v3` (Tier 2) | 50 MHz | `+7.345 ns` | `+1.800 ns` | `0 / 1,220` | `21.7 ps` | `0` (5 M1 rail minhole) |
+| **`myip_v1_0` (Tier 3 Top)** | **50 MHz** | **`+0.174 ns`** | **`+0.018 ns`** | **`0 / 7,748`** | **`62.0 ps`** | **`0`** (4 M1 SRAM edge) |
+
+### 2. Cells, Area & Power Breakdown
+
+| Block | Logic Cells (Block / Equiv. Flat) | Hard Macros | Die Dimensions | Die Area | Power (Internal / Switching / Leakage / Total) |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| `ALU` (Tier 1) | `1,049` / `1,049` | `0` | `86.97 × 83.90 µm` | `7,297 µm²` | `0.199` / `0.089` / `0.0001` / **`0.289 mW`** |
+| `LUTRAM64_2R1W` (Tier 1) | `2,668` / `2,668` | `0` | `150.34 × 148.88 µm` | `22,382 µm²` | `0.488` / `0.101` / `0.0004` / **`0.589 mW`** |
+| `ALU_Array_v3` (Tier 2) | `38` / `21,018` | `20 × ALU` | `610.00 × 530.01 µm` | `0.323 mm²` | `0.047` / `0.150` / `0.00002` / **`0.197 mW`** *(top-level)* |
+| `LDM_Group_v3` (Tier 2) | `640` / `54,000` | `20 × LUTRAM64` | `950.00 × 770.01 µm` | `0.732 mm²` | `0.052` / `0.394` / `0.00007` / **`0.446 mW`** *(top-level)* |
+| **`myip_v1_0` (Tier 3 Top)** | **`14,451`** / **`143,469`** | **5** (`2× LDM_Group`, `1× ALU_Array`, `1× MEM1_4096X32`, `1× MEM2_128X16`) | **`2250 × 2150 µm`** | **`4.838 mm²`** | `16.64` / `2.80` / `200.00`\* / **`219.44 mW`** (`19.44 mW` dynamic) |
+
+- **Top-Level Physical Summary** ([`tier3/top/reports/design_summary.rpt`](tier3/top/reports/design_summary.rpt)):
+  - **Core Area**: `4.620 mm²` (`2200 × 2100 µm`) | **Total Macro Area**: `2.179 mm²` (`47.16%` of core) | **Top Logic StdCell Area**: `0.052 mm²` (`14,451` post-opt logic cells + `130,317` filler cells)
+  - **Total Equivalent Chip Complexity**: **`143,469` standard logic cells** + **`128 Kb` WeightRAM (`MEM1_4096X32`)** + **`2 Kb` BiasRAM (`MEM2_128X16`)**
+  - **Top-Level Routed Wirelength**: **`2.668 m`** (`2,667,780 µm`) across `Metal1–Metal8`
+  - **\*Note on Leakage Power**: The `200 mW` leakage figure comes from the placeholder `cell_leakage_power : 100.000` (mW) attribute inside each of the two GPDK045 prototype SRAM `.lib` files (`MEM1_4096X32` & `MEM2_128X16`); actual standard-cell leakage at Top is `0.0027 mW` (`2.7 µW`) and dynamic power is `19.44 mW`.
 
 ## Layout Gallery (Cadence Encounter EDI v13.10)
 
